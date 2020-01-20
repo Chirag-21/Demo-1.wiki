@@ -1,0 +1,3 @@
+# COUNTING MACHINE
+## *WORKING
+    Currency counters operate by placing a stack of bills in place. The counting machine then pulls each bill through individually, instantly recognizing the number of times an internal beam of light is interrupted to determine the denomination and provide a total. Some currency counters can also detect counterfeit bills by using black light to illuminate the bills, which have florescent symbols imprinted on them, in order to help distinguish the real from counterfeits. The result? You’ve counted and checked bills at lightning speed without concerns of miscounts or having bills rejected by the bank when you make a deposit.
